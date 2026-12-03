@@ -4,6 +4,9 @@ Anwendungsübergreifend und einfach zu bedienen.
 
 Komplett in Deutsch.
 
+⚠️ Die aktuelle Version von WinMakro ist ausschließlich in deutscher Sprache verfügbar.
+    Current version available in German language only.
+
 Makros stehen überall per Popupmenü (mittlere Maustaste) zur Verfügung.
 
 Ob Maus- und Tastaturereignisse, PDF Formulare, Webseiten,
